@@ -1,0 +1,45 @@
+# =====================
+# Node.js
+# =====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =====================
+# Environment variables
+# =====================
+.env
+.env.*
+
+# =====================
+# Docker
+# =====================
+.dockerignore
+
+# =====================
+# OS / Editor
+# =====================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =====================
+# GitHub
+# =====================
+.github/workflows/*.log
+
+# =====================
+# Test / Coverage
+# =====================
+coverage/
+
+# =====================
+# Build artifacts
+# =====================
+dist/
+build/
+
+# =====================
+# Kubernetes loca
